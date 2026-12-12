@@ -17,10 +17,10 @@ share: "true"
 ## 1. Definition
 Optical levitation is a specific sub-field of **optical trapping** where a particle is held in a gas or [[ultra-high vacuum|ultra-high vacuum]] (UHV) instead of a liquid medium. 
 
-While the optical trapping physics (Optical Tweezer) remains identical, the thermodynamic and mechanical behavior of the particle changes drastically due to the lack of a surrounding fluid.
+While the optical trapping physics ([[./Optical Tweezer|Optical Tweezer]]) remains identical, the thermodynamic and mechanical behavior of the particle changes drastically due to the lack of a surrounding fluid.
 
 ## 2. Overdamped vs. Underdamped Dynamics
-The motion of a trapped particle is described by the Langevin Model.
+The motion of a trapped particle is described by the [[./Langevin Model|Langevin Model]].
 
 * **In Liquid (Standard Tweezers):** The motion is **overdamped**. Viscous drag ($\gamma$) dominates. The particle loses kinetic energy to the fluid instantly (relaxation time $\tau \approx$ microseconds).
 
@@ -34,7 +34,7 @@ Optical levitation presents a massive thermodynamic challenge.
 
 ## 4. Applications
 Because optical levitation isolates a particle from environmental noise and friction, it is the premier platform for:
-1.  **Stochastic Thermodynamics:** Testing fundamental energy limits (e.g., Landauer's Principle in underdamped systems) with extreme precision (Dago_2021_CoupledParticleInLiquid2).
+1.  **Stochastic Thermodynamics:** Testing fundamental energy limits (e.g., [[./Landauer's Principle|Landauer's Bound]] in underdamped systems) with extreme precision (Dago_2021_CoupledParticleInLiquid2).
 2.  **Macroscopic Quantum Mechanics:** Using active feedback cooling to slow the particle's motion until it reaches its quantum ground state (Magrini_2021_FirstOptimalQuantumControl).
 3.  **Ultra-sensitive Force Detection:** Detecting forces at the zeptonewton ($10^{-21} \text{ N}$) scale.
 
