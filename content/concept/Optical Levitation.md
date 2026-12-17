@@ -24,7 +24,7 @@ The motion of a trapped particle is described by the [[./Langevin Model|Langevin
 
 * **In Liquid (Standard Tweezers):** The motion is **overdamped**. Viscous drag ($\gamma$) dominates. The particle loses kinetic energy to the fluid instantly (relaxation time $\tau \approx$ microseconds).
 
-* **In Vacuum (Levitation):** The motion is **Underdamped System**. As pressure decreases, friction $\gamma \to 0$. The trapped particle behaves as a nearly perfect harmonic oscillator with an extremely high Quality factor ($Q > 10^8$). Inertia becomes a dominant factor in the particle's dynamics.
+* **In Vacuum (Levitation):** The motion is **[[./Underdamped System|Underdamped]]**. As pressure decreases, friction $\gamma \to 0$. The trapped particle behaves as a nearly perfect harmonic oscillator with an extremely high Quality factor ($Q > 10^8$). Inertia becomes a dominant factor in the particle's dynamics.
 
 ## 3. The Thermal Bottleneck (Heating in Vacuum)
 Optical levitation presents a massive thermodynamic challenge. 
@@ -34,8 +34,8 @@ Optical levitation presents a massive thermodynamic challenge.
 
 ## 4. Applications
 Because optical levitation isolates a particle from environmental noise and friction, it is the premier platform for:
-1.  **Stochastic Thermodynamics:** Testing fundamental energy limits (e.g., [[./Landauer's Principle|Landauer's Bound]] in underdamped systems) with extreme precision (Dago_2021_CoupledParticleInLiquid2).
-2.  **Macroscopic Quantum Mechanics:** Using active feedback cooling to slow the particle's motion until it reaches its quantum ground state (Magrini_2021_FirstOptimalQuantumControl).
+1.  **[[./Stochastic Thermodynamics|Stochastic Thermodynamics]]:** Testing fundamental energy limits (e.g., [[./Landauer's Principle|Landauer's Bound]] in underdamped systems) with extreme precision (Review - Dago_2021_CoupledParticleInLiquid).
+2.  **Macroscopic Quantum Mechanics:** Using active feedback cooling to slow the particle's motion until it reaches its quantum ground state (Review - Magrini_2021_FirstOptimalQuantumControl).
 3.  **Ultra-sensitive Force Detection:** Detecting forces at the zeptonewton ($10^{-21} \text{ N}$) scale.
 
 ---
