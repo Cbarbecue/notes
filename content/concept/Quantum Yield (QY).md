@@ -6,8 +6,6 @@ tags:
 status: done
 share: "true"
 ---
-# Quantum Yield (QY)
-
 ## Simple Definition
 The **Quantum Yield** is the strict efficiency ratio of a **[[./Light-Matter Interactions (Optomechanics)|Photoluminescence]] process** (Absorption and Emission). 
 
