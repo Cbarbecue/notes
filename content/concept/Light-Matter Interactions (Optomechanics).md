@@ -28,7 +28,7 @@ The photon interacts with the particle's electron cloud and bounces off **withou
 
 The wavelength of the photon remains the same.
 
-_This is the process responsible for the optical trapping forces (Gradient and Scattering forces). It is also the light collected by standard interferometers or QPDs to track the particle's position (Homodyne & Heterodyne Detection)._
+_This is the process responsible for the optical trapping forces (Gradient and Scattering forces). It is also the light collected by standard interferometers or QPDs to track the particle's position ([[./Homodyne & Heterodyne Detection|Homodyne Detection]])._
 
 ### Inelastic Scattering (Raman / Brillouin Scattering)
 The photon interacts with the mechanical vibrations of the crystal lattice (**phonons**).
