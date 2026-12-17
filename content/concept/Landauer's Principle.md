@@ -25,9 +25,11 @@ Consequently, the minimum work $W$ required to perform the erasure, and the mini
 $$W \ge Q \ge k_B T \ln 2$$
 At room temperature ($300 K$), this energy limit is extremely small, approximately $3 \times 10^{-21}$ J. While this is orders of magnitude below the energy consumption of modern transistors, it represents a strict, universal physical wall for any future computing architecture.
 ## Utility & Applications
-In Stochastic Thermodynamics and the study of [[./Optical Tweezer|Levitodynamics]] or micro-mechanical systems, Landauer's principle serves as the absolute benchmark for evaluating energetic efficiency.
+In [[./Stochastic Thermodynamics|Stochastic Thermodynamics]] and the study of [[./Optical Tweezer|Levitodynamics]] or micro-mechanical systems, Landauer's principle serves as the absolute benchmark for evaluating energetic efficiency.
 
-Experiments typically use particles trapped in [[./Optical Tweezer|Optical Tweezers]] or Underdamped System mechanical oscillators confined in double-well potentials to create virtual, physical one-bit memories. By applying precise driving forces to merge the wells and force the particle into a known state, researchers can measure the stochastic work and heat along individual trajectories to verify the bound experimentally.
+Experiments typically use particles trapped in [[./Optical Tweezer|Optical Tweezers]] or [[./Underdamped System|Underdamped System]] mechanical oscillators confined in double-well potentials to create virtual, physical one-bit memories. By applying precise driving forces to merge the wells and force the particle into a known state, researchers can measure the stochastic work and heat along individual trajectories to verify the bound experimentally.
 
 ## Limits & Constraints
 **Asymptotic Limit :** The strict _Landauer bound_ can only be reached asymptotically in quasi-static erasure protocols, meaning the process must be infinitely slow relative to the system's relaxation time.
+
+Review - Dago_2021_CoupledParticleInLiquid
