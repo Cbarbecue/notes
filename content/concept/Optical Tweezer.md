@@ -12,12 +12,6 @@ tags:
 status: draft
 share: "true"
 ---
-# Optical Tweezer
-
-**Links :** https://en.wikipedia.org/wiki/Optical_tweezers 
-https://www.lumicks.com/documentation/optical-tweezers#
-[Youtube - Trapping Particles In a Beam of Light—The Optical Tweezers Experiment](https://www.youtube.com/watch?v=y-Tp5oswnNA)
-
 ## Simple Definition
 
 Scientific instruments that use a highly focused laser beam to hold/move microscopic objects. It creates an optical potential well where the particle is trapped in 3D space.
@@ -51,8 +45,15 @@ For a stable 3D trap, the axial gradient force pulling the particle back must ov
 ![[../assets/Pasted image 20260820155327.png|470]]
 _Fig 3: Schematic diagram of a trapped nanoparticle in the Rayleigh Regime. Purple arrows represent the forces acting on the particle._
 ## Trap Stiffness ($k$)
-For small displacements, the optical trap acts as a simple harmonic oscillator. The restoring force is linear $F = -k x$, where $k$ is the trap stiffness.
+For small displacements, the optical trap acts as a simple harmonic oscillator. The restoring force is linear $F = -k x$, where $k$ is the Trap Stiffness.
 $$k = \frac{k_B T}{\sigma^2}$$
 _Where $\sigma^2$ is the variance of the particle's position due to Brownian Motion. _
 
 It is to note that $k$ scales linearly with the laser power $P$, and heavily depends on the refractive index contrast $m = n_p / n_m$.
+
+
+
+**Links :** https://en.wikipedia.org/wiki/Optical_tweezers 
+https://www.lumicks.com/documentation/optical-tweezers#
+[Youtube - Trapping Particles In a Beam of Light—The Optical Tweezers Experiment](https://www.youtube.com/watch?v=y-Tp5oswnNA)
+
