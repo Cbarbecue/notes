@@ -8,8 +8,6 @@ tags:
 status: done
 share: "true"
 ---
-# Linear Quadratic Gaussian Control
-
 ### Simple Definition
 
 **Linear Quadratic Gaussian** (LQG) control is one of the most fundamental optimal control algorithms in engineering. It is designed to optimally control a dynamic system that is subjected to random disturbances (_Gaussian process noise_) and whose sensor provide incomplete, noisy data (_Gaussian measurement noise_).
@@ -51,4 +49,4 @@ The LQR then solves an **Algebraic _Riccati_ Equation** to find an optimal feedb
 In the context of [[./Optical Levitation|Optical Levitation]], LQG is the gold standard for stabilizing and cooling [[NPs|NPs]]:
 - **Overcoming the Standard Quantum Limit:** Because quantum measurement inherently disturbs the particle (measurement backaction) and sensors are imperfect (imprecision noise), an LQG controller is required to optimally filter this noise and apply feedback to reach the motional quantum ground state (Magrini_2021_FirstOptimalQuantumControl).
 
-- **Stabilizing Unstable Potentials:** When trapping a particle at an intensity minimum (a "Dark Trap"), the equilibrium point is a local maximum (unstable). An LQG controller can track the drifting potential and dynamically calculate the exact electrostatic forces needed to hold the particle on the unstable ridge without losing it (Mlynar_2026_LevitatedNPIntensityMinimum).
+- **Stabilizing Unstable Potentials:** When trapping a particle at an intensity minimum (a "Dark Trap"), the equilibrium point is a local maximum (unstable). An LQG controller can track the drifting potential and dynamically calculate the exact electrostatic forces needed to hold the particle on the unstable ridge without losing it (Review - Mlynar_2026_LevitatedNPIntensityMinimum).
