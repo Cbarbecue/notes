@@ -38,7 +38,7 @@ The mathematical foundation of ST was largely laid by K. Sekimoto in the late 19
 One of the most famous results of ST. It relates the non-equilibrium work $W$ done on a system during an arbitrarily fast process to the equilibrium Free Energy difference $\Delta F$:$$ \langle e^{-W / k_B T} \rangle = e^{-\Delta F / k_B T} $$It proves that we can extract perfect equilibrium data from wildly out-of-equilibrium, fluctuating experiments.
 
 ###### Thermodynamic Uncertainty Relation (**TUR**)
-A relatively recent and powerful theorem heavily featured in the Review - Loos_2022_NonReciprocalRefrigerators paper.
+A relatively recent and powerful theorem heavily featured in the [[../review/Review - Loos_2022_NonReciprocalRefrigerators|@Loos2022Review]] paper.
 It states that there is a fundamental trade-off between the **precision** of a thermodynamic current and the **entropy** generated.
 To make the fluctuations of a nano-machine smaller, you must dissipate more heat. You can't have a highly precise, highly efficient, and fast machine all at once.
 
