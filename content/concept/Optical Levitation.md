@@ -29,7 +29,7 @@ The motion of a trapped particle is described by the [[./Langevin Model|Langevin
 ## 3. The Thermal Bottleneck (Heating in Vacuum)
 Optical levitation presents a massive thermodynamic challenge. 
 * **The Problem:** Even highly transparent dielectrics absorb a tiny fraction of the trapping laser energy. In a liquid trap, this heat is instantly dissipated through conduction/convection into the water. In ultra-high vacuum, the only cooling mechanism is blackbody radiation, which is highly inefficient.
-* **The Consequence:** Particles like Nanodiamonds (NDs) or UpConversions will rapidly heat up to hundreds or thousands of Kelvin, causing them to melt, burn, or sublimate inside the trap.
+* **The Consequence:** Particles like Nanodiamonds (NDs) or [[./UpConversion|UCNP]]s will rapidly heat up to hundreds or thousands of Kelvin, causing them to melt, burn, or sublimate inside the trap.
 * **The Solution:** Most UHV levitation experiments use pure silica nanoparticles ($SiO_2$) because of their extremely low absorption in the near-infrared (1064 nm).
 
 ## 4. Applications
