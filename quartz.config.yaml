@@ -11,3 +11,29 @@ configuration:
     - private
     - templates
     - .obsidian
+
+extends: default
+
+configuration:
+  pageTitle: Corentin's Notes
+  pageTitleSuffix: " · Corentin Berhault"
+  enablePopovers: true
+  analytics: null
+  locale: en-US
+  baseUrl: cbarbecue.github.io/notes
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+
+plugins:
+  - source: "@quartz-community/note-properties"
+    enabled: true
+    options:
+      includeAll: false
+      includedProperties:
+        - description
+        - doi
+        - status
+        - tags
+        - aliases
